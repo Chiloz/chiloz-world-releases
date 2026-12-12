@@ -1,31 +1,38 @@
 {
- "version": "0.10.1",
+ "version": "0.10.2",
  "date": "2026-12-12",
  "notes": [
-  "Linux: new .deb installer, double-click it and Chiloz World appears in your applications menu with its icon",
-  "Windows, Android: same game as 0.10.0"
+  "Real sky, moon and weather: rain, storms, lightning, wind",
+  "New water: waves, deep sea, underwater view",
+  "Wide sandy Samfya Beach with footprints",
+  "Flowing waterfalls with mist and spray",
+  "Swimming splashes, ripples and wake",
+  "climb out of pools at any edge or ladder",
+  "Fixed: falling through the deep seabed, stuck in the Villa pool, Villa back door and bedroom, aquarium water, rain inside buildings",
+  "New recorded footstep and water sounds",
+  "Settings: a switch for every new effect, Forward+ renderer on capable PCs"
  ],
  "page": "https://chiloz-world.web.app/download",
  "builds": {
   "linux": {
-   "url": "https://github.com/Chiloz/chiloz-world-releases/releases/download/app-v0.10.1/ChilozWorld-Linux.deb",
-   "size": 156665564,
-   "sha256": "3b6ad9b4d2e43b9bcb2dd67ede6c3cc92447a17861f48545d768af797b7827b7"
+   "url": "https://github.com/Chiloz/chiloz-world-releases/releases/download/app-v0.10.2/ChilozWorld-Linux.deb",
+   "size": 153328900,
+   "sha256": "ce7f99b28a27610daf0eab67fc0995b41337a7126296e094308f1604b9c4b9d6"
   },
   "linux_zip": {
-   "url": "https://github.com/Chiloz/chiloz-world-releases/releases/download/app-v0.10.1/ChilozWorld-Linux.zip",
-   "size": 156369088,
-   "sha256": "b76bf2c6a3670f2388886f1e1a0b6da2c806d40059cd2f9d49d7a06897a413a3"
+   "url": "https://github.com/Chiloz/chiloz-world-releases/releases/download/app-v0.10.2/ChilozWorld-Linux.zip",
+   "size": 153098492,
+   "sha256": "2513a653279fdc10ffbf42c8b220a9f5e4ed70dda5795353c3bd075944efa7bb"
   },
   "windows": {
-   "url": "https://github.com/Chiloz/chiloz-world-releases/releases/download/app-v0.10.1/ChilozWorld-Windows.zip",
-   "size": 163584511,
-   "sha256": "16577407d71af212a94298f480cdcf14a4af6adec4a57512abd9ee2cbd2f4e79"
+   "url": "https://github.com/Chiloz/chiloz-world-releases/releases/download/app-v0.10.2/ChilozWorld-Windows.zip",
+   "size": 160313918,
+   "sha256": "7382181415d290c25ad155ff2054dedc9f13ba8ff9f6bc9fb84af3356920582f"
   },
   "android": {
-   "url": "https://github.com/Chiloz/chiloz-world-releases/releases/download/app-v0.10.1/ChilozWorld-Android.apk",
-   "size": 159376211,
-   "sha256": "031596d6c0bfac52a9874fd8857773a066ceecd72072366718f721cdfa9239eb"
+   "url": "https://github.com/Chiloz/chiloz-world-releases/releases/download/app-v0.10.2/ChilozWorld-Android.apk",
+   "size": 168615060,
+   "sha256": "8de081c7a18d1acdc937dc183da7df30902ef08bfea8f14b5d64d6ceefdde943"
   }
  }
 }

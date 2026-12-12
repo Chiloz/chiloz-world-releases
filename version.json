@@ -23,5 +23,30 @@
    "size": 150153796,
    "sha256": "e5ac7669bb1aa41ea2fed113178637b33ee7a4f9b3ca3445c11ff4b8719e96c4"
   }
+ },
+ "patch": {
+  "version": "0.9.1",
+  "base": "0.9.0",
+  "date": "2026-12-12",
+  "notes": [
+   "New animated loading screen with real progress: Bunny, Penguin, the airship and KOPALA while the world loads"
+  ],
+  "files": {
+   "linux": {
+    "url": "https://github.com/Chiloz/chiloz-world-releases/releases/download/app-v0.9.1/patch-desktop.pck",
+    "size": 97886708,
+    "sha256": "a530cb245ae29bb5b4e6b1a815a0cf44256f9731245d1a2f56f94477312b9ba7"
+   },
+   "windows": {
+    "url": "https://github.com/Chiloz/chiloz-world-releases/releases/download/app-v0.9.1/patch-desktop.pck",
+    "size": 97886708,
+    "sha256": "a530cb245ae29bb5b4e6b1a815a0cf44256f9731245d1a2f56f94477312b9ba7"
+   },
+   "android": {
+    "url": "https://github.com/Chiloz/chiloz-world-releases/releases/download/app-v0.9.1/patch-desktop.pck",
+    "size": 97886708,
+    "sha256": "a530cb245ae29bb5b4e6b1a815a0cf44256f9731245d1a2f56f94477312b9ba7"
+   }
+  }
  }
 }

@@ -25,27 +25,28 @@
   }
  },
  "patch": {
-  "version": "0.9.1",
+  "version": "0.9.2",
   "base": "0.9.0",
   "date": "2026-12-12",
   "notes": [
-   "New animated loading screen with real progress: Bunny, Penguin, the airship and KOPALA while the world loads"
+   "You stay signed in when the game restarts (no more signing in every time)",
+   "If there is no internet at start the game keeps your account and signs you in as soon as it can"
   ],
   "files": {
    "linux": {
-    "url": "https://github.com/Chiloz/chiloz-world-releases/releases/download/app-v0.9.1/patch-desktop.pck",
-    "size": 97886708,
-    "sha256": "a530cb245ae29bb5b4e6b1a815a0cf44256f9731245d1a2f56f94477312b9ba7"
+    "url": "https://github.com/Chiloz/chiloz-world-releases/releases/download/app-v0.9.2/patch-desktop.pck",
+    "size": 97924476,
+    "sha256": "0e7baa96417698213364ba3036df2fe1f1053a8025ecf686db49010a74868355"
    },
    "windows": {
-    "url": "https://github.com/Chiloz/chiloz-world-releases/releases/download/app-v0.9.1/patch-desktop.pck",
-    "size": 97886708,
-    "sha256": "a530cb245ae29bb5b4e6b1a815a0cf44256f9731245d1a2f56f94477312b9ba7"
+    "url": "https://github.com/Chiloz/chiloz-world-releases/releases/download/app-v0.9.2/patch-desktop.pck",
+    "size": 97924476,
+    "sha256": "0e7baa96417698213364ba3036df2fe1f1053a8025ecf686db49010a74868355"
    },
    "android": {
-    "url": "https://github.com/Chiloz/chiloz-world-releases/releases/download/app-v0.9.1/patch-desktop.pck",
-    "size": 97886708,
-    "sha256": "a530cb245ae29bb5b4e6b1a815a0cf44256f9731245d1a2f56f94477312b9ba7"
+    "url": "https://github.com/Chiloz/chiloz-world-releases/releases/download/app-v0.9.2/patch-desktop.pck",
+    "size": 97924476,
+    "sha256": "0e7baa96417698213364ba3036df2fe1f1053a8025ecf686db49010a74868355"
    }
   }
  }

@@ -1,53 +1,28 @@
 {
- "version": "0.9.0",
+ "version": "0.10.0",
  "date": "2026-12-12",
  "notes": [
-  "The Chiloz World app is here: Windows, Linux and Android",
-  "Swimming everywhere, sound, 256 street lights at night, animals, birds and fish",
-  "Small updates now download inside the game by themselves"
+  "Chiloz World has its own app icon: the crowned C, on Windows, Linux and Android",
+  "On Linux the game adds itself to your applications menu",
+  "The loading artwork now shows from the very first second",
+  "Includes the loading screen and stay-signed-in fixes"
  ],
  "page": "https://chiloz-world.web.app/download",
  "builds": {
   "linux": {
-   "url": "https://github.com/Chiloz/chiloz-world-releases/releases/download/app-v0.9.0/ChilozWorld-Linux.zip",
-   "size": 146987795,
-   "sha256": "ef63e4d58136f42baf78a84d797d4c9b47788ed85f080285e71b9b4bf7413003"
+   "url": "https://github.com/Chiloz/chiloz-world-releases/releases/download/app-v0.10.0/ChilozWorld-Linux.zip",
+   "size": 156367152,
+   "sha256": "f5950b8a6c1a3a36aba2418cdd47f3489548cf541e564abdfba60e08647a267d"
   },
   "windows": {
-   "url": "https://github.com/Chiloz/chiloz-world-releases/releases/download/app-v0.9.0/ChilozWorld-Windows.zip",
-   "size": 154134392,
-   "sha256": "f502a3807c15e028362ae0a89ebb68270a3392eea989509e060b969bad65bc08"
+   "url": "https://github.com/Chiloz/chiloz-world-releases/releases/download/app-v0.10.0/ChilozWorld-Windows.zip",
+   "size": 163582574,
+   "sha256": "14806e08342beaf3face1a853dc35a79b0e859dace45c9090fcef9d609cd721c"
   },
   "android": {
-   "url": "https://github.com/Chiloz/chiloz-world-releases/releases/download/app-v0.9.0/ChilozWorld-Android.apk",
-   "size": 150153796,
-   "sha256": "e5ac7669bb1aa41ea2fed113178637b33ee7a4f9b3ca3445c11ff4b8719e96c4"
-  }
- },
- "patch": {
-  "version": "0.9.2",
-  "base": "0.9.0",
-  "date": "2026-12-12",
-  "notes": [
-   "You stay signed in when the game restarts (no more signing in every time)",
-   "If there is no internet at start the game keeps your account and signs you in as soon as it can"
-  ],
-  "files": {
-   "linux": {
-    "url": "https://github.com/Chiloz/chiloz-world-releases/releases/download/app-v0.9.2/patch-desktop.pck",
-    "size": 97924476,
-    "sha256": "0e7baa96417698213364ba3036df2fe1f1053a8025ecf686db49010a74868355"
-   },
-   "windows": {
-    "url": "https://github.com/Chiloz/chiloz-world-releases/releases/download/app-v0.9.2/patch-desktop.pck",
-    "size": 97924476,
-    "sha256": "0e7baa96417698213364ba3036df2fe1f1053a8025ecf686db49010a74868355"
-   },
-   "android": {
-    "url": "https://github.com/Chiloz/chiloz-world-releases/releases/download/app-v0.9.2/patch-desktop.pck",
-    "size": 97924476,
-    "sha256": "0e7baa96417698213364ba3036df2fe1f1053a8025ecf686db49010a74868355"
-   }
+   "url": "https://github.com/Chiloz/chiloz-world-releases/releases/download/app-v0.10.0/ChilozWorld-Android.apk",
+   "size": 159376211,
+   "sha256": "ccac17aac28bdfe712068750142135ea8a5412bfb5069213339787c2180b9166"
   }
  }
 }

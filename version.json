@@ -1,28 +1,31 @@
 {
- "version": "0.10.0",
+ "version": "0.10.1",
  "date": "2026-12-12",
  "notes": [
-  "Chiloz World has its own app icon: the crowned C, on Windows, Linux and Android",
-  "On Linux the game adds itself to your applications menu",
-  "The loading artwork now shows from the very first second",
-  "Includes the loading screen and stay-signed-in fixes"
+  "Linux: new .deb installer, double-click it and Chiloz World appears in your applications menu with its icon",
+  "Windows, Android: same game as 0.10.0"
  ],
  "page": "https://chiloz-world.web.app/download",
  "builds": {
   "linux": {
-   "url": "https://github.com/Chiloz/chiloz-world-releases/releases/download/app-v0.10.0/ChilozWorld-Linux.zip",
-   "size": 156367152,
-   "sha256": "f5950b8a6c1a3a36aba2418cdd47f3489548cf541e564abdfba60e08647a267d"
+   "url": "https://github.com/Chiloz/chiloz-world-releases/releases/download/app-v0.10.1/ChilozWorld-Linux.deb",
+   "size": 156665564,
+   "sha256": "3b6ad9b4d2e43b9bcb2dd67ede6c3cc92447a17861f48545d768af797b7827b7"
+  },
+  "linux_zip": {
+   "url": "https://github.com/Chiloz/chiloz-world-releases/releases/download/app-v0.10.1/ChilozWorld-Linux.zip",
+   "size": 156369088,
+   "sha256": "b76bf2c6a3670f2388886f1e1a0b6da2c806d40059cd2f9d49d7a06897a413a3"
   },
   "windows": {
-   "url": "https://github.com/Chiloz/chiloz-world-releases/releases/download/app-v0.10.0/ChilozWorld-Windows.zip",
-   "size": 163582574,
-   "sha256": "14806e08342beaf3face1a853dc35a79b0e859dace45c9090fcef9d609cd721c"
+   "url": "https://github.com/Chiloz/chiloz-world-releases/releases/download/app-v0.10.1/ChilozWorld-Windows.zip",
+   "size": 163584511,
+   "sha256": "16577407d71af212a94298f480cdcf14a4af6adec4a57512abd9ee2cbd2f4e79"
   },
   "android": {
-   "url": "https://github.com/Chiloz/chiloz-world-releases/releases/download/app-v0.10.0/ChilozWorld-Android.apk",
+   "url": "https://github.com/Chiloz/chiloz-world-releases/releases/download/app-v0.10.1/ChilozWorld-Android.apk",
    "size": 159376211,
-   "sha256": "ccac17aac28bdfe712068750142135ea8a5412bfb5069213339787c2180b9166"
+   "sha256": "031596d6c0bfac52a9874fd8857773a066ceecd72072366718f721cdfa9239eb"
   }
  }
 }

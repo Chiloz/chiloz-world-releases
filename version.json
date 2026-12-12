@@ -1,0 +1,27 @@
+{
+ "version": "0.9.0",
+ "date": "2026-12-12",
+ "notes": [
+  "The Chiloz World app is here: Windows, Linux and Android",
+  "Swimming everywhere, sound, 256 street lights at night, animals, birds and fish",
+  "Small updates now download inside the game by themselves"
+ ],
+ "page": "https://chiloz-world.web.app/download",
+ "builds": {
+  "linux": {
+   "url": "https://github.com/Chiloz/chiloz-world-releases/releases/download/app-v0.9.0/ChilozWorld-Linux.zip",
+   "size": 146987795,
+   "sha256": "ef63e4d58136f42baf78a84d797d4c9b47788ed85f080285e71b9b4bf7413003"
+  },
+  "windows": {
+   "url": "https://github.com/Chiloz/chiloz-world-releases/releases/download/app-v0.9.0/ChilozWorld-Windows.zip",
+   "size": 154134392,
+   "sha256": "f502a3807c15e028362ae0a89ebb68270a3392eea989509e060b969bad65bc08"
+  },
+  "android": {
+   "url": "https://github.com/Chiloz/chiloz-world-releases/releases/download/app-v0.9.0/ChilozWorld-Android.apk",
+   "size": 150153796,
+   "sha256": "e5ac7669bb1aa41ea2fed113178637b33ee7a4f9b3ca3445c11ff4b8719e96c4"
+  }
+ }
+}

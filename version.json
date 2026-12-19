@@ -36,27 +36,34 @@
   }
  },
  "patch": {
-  "version": "0.10.5",
+  "version": "0.10.6",
   "base": "0.10.2",
   "date": "2026-12-19",
   "notes": [
-   "test"
+   "Natural jumping (coyote time, better air control, easier Cloud Steps)",
+   "V eye view",
+   "L torch + lighter nights",
+   "a second ship, The Bunny",
+   "pier clear of the umbrella",
+   "rope signs only up close",
+   "island people date, play, hug, kiss, fight and fish",
+   "plus 0.10.5: 3D clouds, island in its cloud bank, real island water, sharks and fish, ship momentum + brakes, F2 time and weather"
   ],
   "files": {
    "linux": {
-    "url": "https://github.com/Chiloz/chiloz-world-releases/releases/download/app-v0.10.5/patch-desktop.pck",
-    "size": 39345112,
-    "sha256": "18f18ebf189b9f1ee20c1ef40e846046b802aadd9483ec0245bcf2afc19023b7"
+    "url": "https://github.com/Chiloz/chiloz-world-releases/releases/download/app-v0.10.6/patch-desktop.pck",
+    "size": 39373360,
+    "sha256": "25d1dcf29cea5cb2b5ba801a9a31a8c0c1e74ec1b540864367e355c594766043"
    },
    "windows": {
-    "url": "https://github.com/Chiloz/chiloz-world-releases/releases/download/app-v0.10.5/patch-desktop.pck",
-    "size": 39345112,
-    "sha256": "18f18ebf189b9f1ee20c1ef40e846046b802aadd9483ec0245bcf2afc19023b7"
+    "url": "https://github.com/Chiloz/chiloz-world-releases/releases/download/app-v0.10.6/patch-desktop.pck",
+    "size": 39373360,
+    "sha256": "25d1dcf29cea5cb2b5ba801a9a31a8c0c1e74ec1b540864367e355c594766043"
    },
    "android": {
-    "url": "https://github.com/Chiloz/chiloz-world-releases/releases/download/app-v0.10.5/patch-android.pck",
-    "size": 39345112,
-    "sha256": "18f18ebf189b9f1ee20c1ef40e846046b802aadd9483ec0245bcf2afc19023b7"
+    "url": "https://github.com/Chiloz/chiloz-world-releases/releases/download/app-v0.10.6/patch-android.pck",
+    "size": 39373360,
+    "sha256": "25d1dcf29cea5cb2b5ba801a9a31a8c0c1e74ec1b540864367e355c594766043"
    }
   }
  }

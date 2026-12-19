@@ -36,32 +36,31 @@
   }
  },
  "patch": {
-  "version": "0.10.3",
+  "version": "0.10.4",
   "base": "0.10.2",
   "date": "2026-12-19",
   "notes": [
-   "The open sea: sail the pirate ship from the new Samfya Pier",
-   "floating islands far out in the sky (climb the sky rope)",
-   "underwater reef base",
-   "dolphins, a whale, mantas, sharks and reef fish",
-   "seagrass, coral and sea arches on the seabed",
-   "fixed wet sand on Samfya Beach"
+   "Sky isles have residents and pets now (talk to them, pet Bunny and Penguin)",
+   "Cloud Steps: a jump course with coins, a trophy and a sky chest",
+   "new TRAVEL button (or M) instead of the list of places",
+   "new Settings menu with tabs and switches",
+   "new button sounds"
   ],
   "files": {
    "linux": {
-    "url": "https://github.com/Chiloz/chiloz-world-releases/releases/download/app-v0.10.3/patch-desktop.pck",
-    "size": 34175248,
-    "sha256": "42967b8148927782538045cb673c4bca285efc431f4fc40297db5895c004f18a"
+    "url": "https://github.com/Chiloz/chiloz-world-releases/releases/download/app-v0.10.4/patch-desktop.pck",
+    "size": 37866140,
+    "sha256": "d1b3ea02f5ecac4ebb8210e2e347fa73b2ce6a73d8883d3702aa7b9d8513d03c"
    },
    "windows": {
-    "url": "https://github.com/Chiloz/chiloz-world-releases/releases/download/app-v0.10.3/patch-desktop.pck",
-    "size": 34175248,
-    "sha256": "42967b8148927782538045cb673c4bca285efc431f4fc40297db5895c004f18a"
+    "url": "https://github.com/Chiloz/chiloz-world-releases/releases/download/app-v0.10.4/patch-desktop.pck",
+    "size": 37866140,
+    "sha256": "d1b3ea02f5ecac4ebb8210e2e347fa73b2ce6a73d8883d3702aa7b9d8513d03c"
    },
    "android": {
-    "url": "https://github.com/Chiloz/chiloz-world-releases/releases/download/app-v0.10.3/patch-android.pck",
-    "size": 34175248,
-    "sha256": "42967b8148927782538045cb673c4bca285efc431f4fc40297db5895c004f18a"
+    "url": "https://github.com/Chiloz/chiloz-world-releases/releases/download/app-v0.10.4/patch-android.pck",
+    "size": 37866140,
+    "sha256": "d1b3ea02f5ecac4ebb8210e2e347fa73b2ce6a73d8883d3702aa7b9d8513d03c"
    }
   }
  }

@@ -34,5 +34,35 @@
    "size": 168615060,
    "sha256": "8de081c7a18d1acdc937dc183da7df30902ef08bfea8f14b5d64d6ceefdde943"
   }
+ },
+ "patch": {
+  "version": "0.10.3",
+  "base": "0.10.2",
+  "date": "2026-12-19",
+  "notes": [
+   "The open sea: sail the pirate ship from the new Samfya Pier",
+   "floating islands far out in the sky (climb the sky rope)",
+   "underwater reef base",
+   "dolphins, a whale, mantas, sharks and reef fish",
+   "seagrass, coral and sea arches on the seabed",
+   "fixed wet sand on Samfya Beach"
+  ],
+  "files": {
+   "linux": {
+    "url": "https://github.com/Chiloz/chiloz-world-releases/releases/download/app-v0.10.3/patch-desktop.pck",
+    "size": 34175248,
+    "sha256": "42967b8148927782538045cb673c4bca285efc431f4fc40297db5895c004f18a"
+   },
+   "windows": {
+    "url": "https://github.com/Chiloz/chiloz-world-releases/releases/download/app-v0.10.3/patch-desktop.pck",
+    "size": 34175248,
+    "sha256": "42967b8148927782538045cb673c4bca285efc431f4fc40297db5895c004f18a"
+   },
+   "android": {
+    "url": "https://github.com/Chiloz/chiloz-world-releases/releases/download/app-v0.10.3/patch-android.pck",
+    "size": 34175248,
+    "sha256": "42967b8148927782538045cb673c4bca285efc431f4fc40297db5895c004f18a"
+   }
+  }
  }
 }

@@ -36,34 +36,39 @@
   }
  },
  "patch": {
-  "version": "0.10.6",
+  "version": "0.10.7",
   "base": "0.10.2",
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "notes": [
-   "Natural jumping (coyote time, better air control, easier Cloud Steps)",
-   "V eye view",
-   "L torch + lighter nights",
-   "a second ship, The Bunny",
-   "pier clear of the umbrella",
-   "rope signs only up close",
-   "island people date, play, hug, kiss, fight and fish",
-   "plus 0.10.5: 3D clouds, island in its cloud bank, real island water, sharks and fish, ship momentum + brakes, F2 time and weather"
+   "New roads with round junctions and real bridges over the stream",
+   "Mini Town and Kopala Heights doors open into furnished homes",
+   "Nobody walks through anybody",
+   "feet stay on the ground",
+   "Cloud families",
+   "Health and hunger, shark bites, wake up at the clinic",
+   "Babble voices",
+   "City people date, kiss, play, buy coffee, argue and fight",
+   "Moving cars",
+   "Daily challenges",
+   "Story: The Broken Crown chapters 1-4",
+   "Kopala Heights villas with pools",
+   "Old Kopala, the city under the sea"
   ],
   "files": {
    "linux": {
-    "url": "https://github.com/Chiloz/chiloz-world-releases/releases/download/app-v0.10.6/patch-desktop.pck",
-    "size": 39373360,
-    "sha256": "25d1dcf29cea5cb2b5ba801a9a31a8c0c1e74ec1b540864367e355c594766043"
+    "url": "https://github.com/Chiloz/chiloz-world-releases/releases/download/app-v0.10.7/patch-desktop.pck",
+    "size": 40961720,
+    "sha256": "0fb06c0d7a6ebeb04d246055e51b32742d171ee6f20d5f89df1fe7553227ed1f"
    },
    "windows": {
-    "url": "https://github.com/Chiloz/chiloz-world-releases/releases/download/app-v0.10.6/patch-desktop.pck",
-    "size": 39373360,
-    "sha256": "25d1dcf29cea5cb2b5ba801a9a31a8c0c1e74ec1b540864367e355c594766043"
+    "url": "https://github.com/Chiloz/chiloz-world-releases/releases/download/app-v0.10.7/patch-desktop.pck",
+    "size": 40961720,
+    "sha256": "0fb06c0d7a6ebeb04d246055e51b32742d171ee6f20d5f89df1fe7553227ed1f"
    },
    "android": {
-    "url": "https://github.com/Chiloz/chiloz-world-releases/releases/download/app-v0.10.6/patch-android.pck",
-    "size": 39373360,
-    "sha256": "25d1dcf29cea5cb2b5ba801a9a31a8c0c1e74ec1b540864367e355c594766043"
+    "url": "https://github.com/Chiloz/chiloz-world-releases/releases/download/app-v0.10.7/patch-android.pck",
+    "size": 40961720,
+    "sha256": "0fb06c0d7a6ebeb04d246055e51b32742d171ee6f20d5f89df1fe7553227ed1f"
    }
   }
  }

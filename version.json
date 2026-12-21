@@ -36,30 +36,29 @@
   }
  },
  "patch": {
-  "version": "0.10.8",
+  "version": "0.10.9",
   "base": "0.10.2",
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "notes": [
-   "Minimap top-right (turns with you)",
-   "N or click it: the big map, click a place to travel",
-   "Story goal, race starts and friends on the map",
-   "Hidden places stay hidden"
+   "Kopala Stadium replaces the football pitch",
+   "Match day every Saturday 15:00-17:00",
+   "Kick the ball and take penalties (Penalty King)"
   ],
   "files": {
    "linux": {
-    "url": "https://github.com/Chiloz/chiloz-world-releases/releases/download/app-v0.10.8/patch-desktop.pck",
-    "size": 43901092,
-    "sha256": "d39164789bc89dcbda17d735c787c155a170590355c955742d207b7818585079"
+    "url": "https://github.com/Chiloz/chiloz-world-releases/releases/download/app-v0.10.9/patch-desktop.pck",
+    "size": 44011224,
+    "sha256": "2f6d7fa4b29f40cc7dd0ba3aa9e0613d62e32d2644c0ab1c1fd3a6c2562441cd"
    },
    "windows": {
-    "url": "https://github.com/Chiloz/chiloz-world-releases/releases/download/app-v0.10.8/patch-desktop.pck",
-    "size": 43901092,
-    "sha256": "d39164789bc89dcbda17d735c787c155a170590355c955742d207b7818585079"
+    "url": "https://github.com/Chiloz/chiloz-world-releases/releases/download/app-v0.10.9/patch-desktop.pck",
+    "size": 44011224,
+    "sha256": "2f6d7fa4b29f40cc7dd0ba3aa9e0613d62e32d2644c0ab1c1fd3a6c2562441cd"
    },
    "android": {
-    "url": "https://github.com/Chiloz/chiloz-world-releases/releases/download/app-v0.10.8/patch-android.pck",
-    "size": 43901092,
-    "sha256": "d39164789bc89dcbda17d735c787c155a170590355c955742d207b7818585079"
+    "url": "https://github.com/Chiloz/chiloz-world-releases/releases/download/app-v0.10.9/patch-android.pck",
+    "size": 44011224,
+    "sha256": "2f6d7fa4b29f40cc7dd0ba3aa9e0613d62e32d2644c0ab1c1fd3a6c2562441cd"
    }
   }
  }

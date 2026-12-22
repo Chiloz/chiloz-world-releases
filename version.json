@@ -36,33 +36,31 @@
   }
  },
  "patch": {
-  "version": "0.11.0",
+  "version": "0.12.0",
   "base": "0.10.2",
   "date": "2026-12-22",
   "notes": [
-   "Kopala re-planned: new roads, villas on the hills, tidy neighbourhoods",
-   "Kopala Stadium gets a real entrance",
-   "Chiloz Tower is open: lobby, cafe, aquariums, Labs and Sky Lounge",
-   "The first new villa you can walk into",
-   "Drivers with somewhere to go",
-   "People run for cover when it pours",
-   "Fixed: getting stuck on round roads, kicks flying backwards, fishing on dry land"
+   "Five new villas on Kopala Heights you can walk into, all with real pools",
+   "JOKACHI TOWER is open: 26 furnished levels with people at work",
+   "Gardens, fences and gates round the mini houses (switch: Settings, Gardens)",
+   "New minimap",
+   "Fixed: flickering ceilings in JOKACHI TOWER"
   ],
   "files": {
    "linux": {
-    "url": "https://github.com/Chiloz/chiloz-world-releases/releases/download/app-v0.11.0/patch-desktop.pck",
-    "size": 89759760,
-    "sha256": "3e10c414437281da4e8aa371500518a853794665bd6274eb9ef89c87fd7099d6"
+    "url": "https://github.com/Chiloz/chiloz-world-releases/releases/download/app-v0.12.0/patch-desktop.pck",
+    "size": 93108424,
+    "sha256": "20434504e3736ae2f41ea680ead3148dc568c87979d2be9db7f86815c741f9f5"
    },
    "windows": {
-    "url": "https://github.com/Chiloz/chiloz-world-releases/releases/download/app-v0.11.0/patch-desktop.pck",
-    "size": 89759760,
-    "sha256": "3e10c414437281da4e8aa371500518a853794665bd6274eb9ef89c87fd7099d6"
+    "url": "https://github.com/Chiloz/chiloz-world-releases/releases/download/app-v0.12.0/patch-desktop.pck",
+    "size": 93108424,
+    "sha256": "20434504e3736ae2f41ea680ead3148dc568c87979d2be9db7f86815c741f9f5"
    },
    "android": {
-    "url": "https://github.com/Chiloz/chiloz-world-releases/releases/download/app-v0.11.0/patch-android.pck",
-    "size": 89759760,
-    "sha256": "3e10c414437281da4e8aa371500518a853794665bd6274eb9ef89c87fd7099d6"
+    "url": "https://github.com/Chiloz/chiloz-world-releases/releases/download/app-v0.12.0/patch-android.pck",
+    "size": 93108424,
+    "sha256": "20434504e3736ae2f41ea680ead3148dc568c87979d2be9db7f86815c741f9f5"
    }
   }
  }

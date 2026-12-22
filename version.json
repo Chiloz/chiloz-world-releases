@@ -36,31 +36,32 @@
   }
  },
  "patch": {
-  "version": "0.12.0",
+  "version": "0.13.0",
   "base": "0.10.2",
   "date": "2026-12-22",
   "notes": [
-   "Five new villas on Kopala Heights you can walk into, all with real pools",
-   "JOKACHI TOWER is open: 26 furnished levels with people at work",
-   "Gardens, fences and gates round the mini houses (switch: Settings, Gardens)",
-   "New minimap",
-   "Fixed: flickering ceilings in JOKACHI TOWER"
+   "New roads everywhere: kerbs, brick footpaths, zebra crossings and two roundabouts",
+   "Jacaranda trees, street lamps, benches, bus shelters and road signs",
+   "Country roads with red soil shoulders and guard rails",
+   "Wet shiny roads in the rain",
+   "Grass no longer turns white against the sun",
+   "New minimap"
   ],
   "files": {
    "linux": {
-    "url": "https://github.com/Chiloz/chiloz-world-releases/releases/download/app-v0.12.0/patch-desktop.pck",
-    "size": 93108424,
-    "sha256": "20434504e3736ae2f41ea680ead3148dc568c87979d2be9db7f86815c741f9f5"
+    "url": "https://github.com/Chiloz/chiloz-world-releases/releases/download/app-v0.13.0/patch-desktop.pck",
+    "size": 102624320,
+    "sha256": "e7ca7be5529da6207880d3257efb409b408789172c2d89efb0811c4e8a1ee5b6"
    },
    "windows": {
-    "url": "https://github.com/Chiloz/chiloz-world-releases/releases/download/app-v0.12.0/patch-desktop.pck",
-    "size": 93108424,
-    "sha256": "20434504e3736ae2f41ea680ead3148dc568c87979d2be9db7f86815c741f9f5"
+    "url": "https://github.com/Chiloz/chiloz-world-releases/releases/download/app-v0.13.0/patch-desktop.pck",
+    "size": 102624320,
+    "sha256": "e7ca7be5529da6207880d3257efb409b408789172c2d89efb0811c4e8a1ee5b6"
    },
    "android": {
-    "url": "https://github.com/Chiloz/chiloz-world-releases/releases/download/app-v0.12.0/patch-android.pck",
-    "size": 93108424,
-    "sha256": "20434504e3736ae2f41ea680ead3148dc568c87979d2be9db7f86815c741f9f5"
+    "url": "https://github.com/Chiloz/chiloz-world-releases/releases/download/app-v0.13.0/patch-android.pck",
+    "size": 102624320,
+    "sha256": "d7cd4e140c8b9a683971a47c84c4a4f2160b69888216b95aacd089d3cf78feaf"
    }
   }
  }

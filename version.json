@@ -36,29 +36,33 @@
   }
  },
  "patch": {
-  "version": "0.10.9",
+  "version": "0.11.0",
   "base": "0.10.2",
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "notes": [
-   "Kopala Stadium replaces the football pitch",
-   "Match day every Saturday 15:00-17:00",
-   "Kick the ball and take penalties (Penalty King)"
+   "Kopala re-planned: new roads, villas on the hills, tidy neighbourhoods",
+   "Kopala Stadium gets a real entrance",
+   "Chiloz Tower is open: lobby, cafe, aquariums, Labs and Sky Lounge",
+   "The first new villa you can walk into",
+   "Drivers with somewhere to go",
+   "People run for cover when it pours",
+   "Fixed: getting stuck on round roads, kicks flying backwards, fishing on dry land"
   ],
   "files": {
    "linux": {
-    "url": "https://github.com/Chiloz/chiloz-world-releases/releases/download/app-v0.10.9/patch-desktop.pck",
-    "size": 44011224,
-    "sha256": "2f6d7fa4b29f40cc7dd0ba3aa9e0613d62e32d2644c0ab1c1fd3a6c2562441cd"
+    "url": "https://github.com/Chiloz/chiloz-world-releases/releases/download/app-v0.11.0/patch-desktop.pck",
+    "size": 89759760,
+    "sha256": "3e10c414437281da4e8aa371500518a853794665bd6274eb9ef89c87fd7099d6"
    },
    "windows": {
-    "url": "https://github.com/Chiloz/chiloz-world-releases/releases/download/app-v0.10.9/patch-desktop.pck",
-    "size": 44011224,
-    "sha256": "2f6d7fa4b29f40cc7dd0ba3aa9e0613d62e32d2644c0ab1c1fd3a6c2562441cd"
+    "url": "https://github.com/Chiloz/chiloz-world-releases/releases/download/app-v0.11.0/patch-desktop.pck",
+    "size": 89759760,
+    "sha256": "3e10c414437281da4e8aa371500518a853794665bd6274eb9ef89c87fd7099d6"
    },
    "android": {
-    "url": "https://github.com/Chiloz/chiloz-world-releases/releases/download/app-v0.10.9/patch-android.pck",
-    "size": 44011224,
-    "sha256": "2f6d7fa4b29f40cc7dd0ba3aa9e0613d62e32d2644c0ab1c1fd3a6c2562441cd"
+    "url": "https://github.com/Chiloz/chiloz-world-releases/releases/download/app-v0.11.0/patch-android.pck",
+    "size": 89759760,
+    "sha256": "3e10c414437281da4e8aa371500518a853794665bd6274eb9ef89c87fd7099d6"
    }
   }
  }

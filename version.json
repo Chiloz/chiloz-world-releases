@@ -36,33 +36,29 @@
   }
  },
  "patch": {
-  "version": "0.13.1",
+  "version": "0.13.2",
   "base": "0.10.2",
   "date": "2026-12-23",
   "notes": [
-   "No more getting stuck in windows",
-   "Leaving JOKACHI Tower puts you at the door",
-   "Sharks keep away from the beach",
-   "Real fish in the tower aquariums",
-   "Cinema: more seats and sliding pictures",
-   "Roundabouts finished",
-   "Races show you where to go"
+   "Walk straight into JOKACHI Tower through real sliding doors",
+   "A real lift: walk in, pick your floor, feel the ride",
+   "No more black screen in the towers"
   ],
   "files": {
    "linux": {
-    "url": "https://github.com/Chiloz/chiloz-world-releases/releases/download/app-v0.13.1/patch-desktop.pck",
-    "size": 102648112,
-    "sha256": "5d771fef77463cf75df903d3630b700f9a6fa4ba6ac4ef8d97f743786db65a06"
+    "url": "https://github.com/Chiloz/chiloz-world-releases/releases/download/app-v0.13.2/patch-desktop.pck",
+    "size": 102675600,
+    "sha256": "4bc78059a5f0ea3e1e6611d9af0522881ebad9baf0a1fa351fac017746c1a42a"
    },
    "windows": {
-    "url": "https://github.com/Chiloz/chiloz-world-releases/releases/download/app-v0.13.1/patch-desktop.pck",
-    "size": 102648112,
-    "sha256": "5d771fef77463cf75df903d3630b700f9a6fa4ba6ac4ef8d97f743786db65a06"
+    "url": "https://github.com/Chiloz/chiloz-world-releases/releases/download/app-v0.13.2/patch-desktop.pck",
+    "size": 102675600,
+    "sha256": "4bc78059a5f0ea3e1e6611d9af0522881ebad9baf0a1fa351fac017746c1a42a"
    },
    "android": {
-    "url": "https://github.com/Chiloz/chiloz-world-releases/releases/download/app-v0.13.1/patch-android.pck",
-    "size": 102648112,
-    "sha256": "e006038f7ef0a51e1f0c09fab9d84a55947a9428001f3a07ab2d68820940424d"
+    "url": "https://github.com/Chiloz/chiloz-world-releases/releases/download/app-v0.13.2/patch-android.pck",
+    "size": 102675600,
+    "sha256": "46f794a613f12e2d6a1ffd8024c76f32edc0a4fbb0834412f81709b06d8f2714"
    }
   }
  }

@@ -36,32 +36,33 @@
   }
  },
  "patch": {
-  "version": "0.13.0",
+  "version": "0.13.1",
   "base": "0.10.2",
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "notes": [
-   "New roads everywhere: kerbs, brick footpaths, zebra crossings and two roundabouts",
-   "Jacaranda trees, street lamps, benches, bus shelters and road signs",
-   "Country roads with red soil shoulders and guard rails",
-   "Wet shiny roads in the rain",
-   "Grass no longer turns white against the sun",
-   "New minimap"
+   "No more getting stuck in windows",
+   "Leaving JOKACHI Tower puts you at the door",
+   "Sharks keep away from the beach",
+   "Real fish in the tower aquariums",
+   "Cinema: more seats and sliding pictures",
+   "Roundabouts finished",
+   "Races show you where to go"
   ],
   "files": {
    "linux": {
-    "url": "https://github.com/Chiloz/chiloz-world-releases/releases/download/app-v0.13.0/patch-desktop.pck",
-    "size": 102624320,
-    "sha256": "e7ca7be5529da6207880d3257efb409b408789172c2d89efb0811c4e8a1ee5b6"
+    "url": "https://github.com/Chiloz/chiloz-world-releases/releases/download/app-v0.13.1/patch-desktop.pck",
+    "size": 102648112,
+    "sha256": "5d771fef77463cf75df903d3630b700f9a6fa4ba6ac4ef8d97f743786db65a06"
    },
    "windows": {
-    "url": "https://github.com/Chiloz/chiloz-world-releases/releases/download/app-v0.13.0/patch-desktop.pck",
-    "size": 102624320,
-    "sha256": "e7ca7be5529da6207880d3257efb409b408789172c2d89efb0811c4e8a1ee5b6"
+    "url": "https://github.com/Chiloz/chiloz-world-releases/releases/download/app-v0.13.1/patch-desktop.pck",
+    "size": 102648112,
+    "sha256": "5d771fef77463cf75df903d3630b700f9a6fa4ba6ac4ef8d97f743786db65a06"
    },
    "android": {
-    "url": "https://github.com/Chiloz/chiloz-world-releases/releases/download/app-v0.13.0/patch-android.pck",
-    "size": 102624320,
-    "sha256": "d7cd4e140c8b9a683971a47c84c4a4f2160b69888216b95aacd089d3cf78feaf"
+    "url": "https://github.com/Chiloz/chiloz-world-releases/releases/download/app-v0.13.1/patch-android.pck",
+    "size": 102648112,
+    "sha256": "e006038f7ef0a51e1f0c09fab9d84a55947a9428001f3a07ab2d68820940424d"
    }
   }
  }

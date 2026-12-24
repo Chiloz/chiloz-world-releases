@@ -36,30 +36,30 @@
   }
  },
  "patch": {
-  "version": "0.16.0",
+  "version": "0.17.0",
   "base": "0.10.2",
   "date": "2026-12-24",
   "notes": [
-   "JOKACHI TOWER has its own people: 26 new species, one crew for every floor",
-   "They walk, work, chat and remember you, and some of them float",
-   "Press E to talk or Shift+E for what they can do for you",
-   "Sneak up on them quietly if you dare"
+   "Kopala Oceanarium: a lift right of the doors takes you to the halls under the sea",
+   "Great Dome, Shark Theatre, Jelly Garden and Deep Cafe, joined by glass tunnels",
+   "feed the sharks, eat at the cafe, collect four sea stamps for K60",
+   "staff and visitors in the whole museum"
   ],
   "files": {
    "linux": {
-    "url": "https://github.com/Chiloz/chiloz-world-releases/releases/download/app-v0.16.0/patch-desktop.pck",
-    "size": 170390548,
-    "sha256": "24bcad4e6d176abab529cbcbdbc18191463ebb896bfa35ed020001b7c219bc61"
+    "url": "https://github.com/Chiloz/chiloz-world-releases/releases/download/app-v0.17.0/patch-desktop.pck",
+    "size": 170441264,
+    "sha256": "25fba38467e0b99e98108a83544f55bfd98d570a7830c1920736d9ce7707aeea"
    },
    "windows": {
-    "url": "https://github.com/Chiloz/chiloz-world-releases/releases/download/app-v0.16.0/patch-desktop.pck",
-    "size": 170390548,
-    "sha256": "24bcad4e6d176abab529cbcbdbc18191463ebb896bfa35ed020001b7c219bc61"
+    "url": "https://github.com/Chiloz/chiloz-world-releases/releases/download/app-v0.17.0/patch-desktop.pck",
+    "size": 170441264,
+    "sha256": "25fba38467e0b99e98108a83544f55bfd98d570a7830c1920736d9ce7707aeea"
    },
    "android": {
-    "url": "https://github.com/Chiloz/chiloz-world-releases/releases/download/app-v0.16.0/patch-android.pck",
-    "size": 170390548,
-    "sha256": "4dba8fe0ea7c3aa7ab010642ae851deb4c4adeff078636e560026ec10c712fc7"
+    "url": "https://github.com/Chiloz/chiloz-world-releases/releases/download/app-v0.17.0/patch-android.pck",
+    "size": 170441264,
+    "sha256": "61217fda929a7e5d821f74916bcf188ff57096f7f25f81b773d16d2e79b5b11a"
    }
   }
  }

@@ -36,29 +36,31 @@
   }
  },
  "patch": {
-  "version": "0.14.0",
+  "version": "0.15.0",
   "base": "0.10.2",
   "date": "2026-12-24",
   "notes": [
-   "Something beautiful is waiting far out at sea: take a ship from Samfya Pier and sail north-east",
-   "Kopala Oceanarium: great tank, sea windows, jellyfish and a whale skeleton",
-   "It glows at night"
+   "Six ships now sail from the new Kopala Cruise Terminal off Samfya Beach (Travel, Cruise Terminal)",
+   "Kopala Queen: a 200 m liner with a saloon, a band, a buffet, a pool and a slide",
+   "Walk the decks while they sail, blow the horn or take the wheel",
+   "Fell in the sea? The rescue boat comes for you",
+   "Fixed: a crack in the ocean far out"
   ],
   "files": {
    "linux": {
-    "url": "https://github.com/Chiloz/chiloz-world-releases/releases/download/app-v0.14.0/patch-desktop.pck",
-    "size": 149677280,
-    "sha256": "ec363e8763d890368545ba44a7dd45cfa02148f3bc5bf1dcb30b3083e32ca65a"
+    "url": "https://github.com/Chiloz/chiloz-world-releases/releases/download/app-v0.15.0/patch-desktop.pck",
+    "size": 160144552,
+    "sha256": "553ba9df679ef9313658856eb17c17ad818355f3c64d0e54ff6a7e0ab270fef9"
    },
    "windows": {
-    "url": "https://github.com/Chiloz/chiloz-world-releases/releases/download/app-v0.14.0/patch-desktop.pck",
-    "size": 149677280,
-    "sha256": "ec363e8763d890368545ba44a7dd45cfa02148f3bc5bf1dcb30b3083e32ca65a"
+    "url": "https://github.com/Chiloz/chiloz-world-releases/releases/download/app-v0.15.0/patch-desktop.pck",
+    "size": 160144552,
+    "sha256": "553ba9df679ef9313658856eb17c17ad818355f3c64d0e54ff6a7e0ab270fef9"
    },
    "android": {
-    "url": "https://github.com/Chiloz/chiloz-world-releases/releases/download/app-v0.14.0/patch-android.pck",
-    "size": 149677280,
-    "sha256": "7283f4e3d2804dacda25ed99cd0aa78f37dfdca4c3f22feb5698185c3ebdc96b"
+    "url": "https://github.com/Chiloz/chiloz-world-releases/releases/download/app-v0.15.0/patch-android.pck",
+    "size": 160144552,
+    "sha256": "754178a23e20b1e81564952af2d310a6c7d6a5e77db8de5af8820debe319f6ed"
    }
   }
  }

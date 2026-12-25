@@ -40,32 +40,35 @@
   }
  },
  "patch": {
-  "version": "1.0.1",
+  "version": "1.0.2",
   "base": "1.0.0",
   "date": "2026-12-25",
   "notes": [
-   "Snow over Kopala, a Christmas tree with a present for everybody in front of JOKACHI TOWER, lights in the streets and wreaths on the doors, every room decorated, footprints in the snow"
+   "Riverdale Mall is a real mall: 41 places to shop, take it off the shelf and pay at the till",
+   "Escalators that carry you, a food court where you can sit and eat, staff and shoppers",
+   "Cinema with three films and the Fun Zone arcade on level 2",
+   "Restrooms, Penguin Cafe and Book Nook can be reached now"
   ],
   "files": {
    "linux": {
-    "url": "https://github.com/Chiloz/chiloz-world-releases/releases/download/app-v1.0.1/patch-desktop.pck",
-    "size": 3105888,
-    "sha256": "d525a43fb70bc0e9c9218859a71c19dd618bec50fac6fd2ae3e62dcdf2274c96"
+    "url": "https://github.com/Chiloz/chiloz-world-releases/releases/download/app-v1.0.2/patch-desktop.pck",
+    "size": 11536624,
+    "sha256": "fa338da826df95f40afa54b450b4130396d65f47a503cf86d99642b9cbfd3ffa"
    },
    "windows": {
-    "url": "https://github.com/Chiloz/chiloz-world-releases/releases/download/app-v1.0.1/patch-desktop.pck",
-    "size": 3105888,
-    "sha256": "d525a43fb70bc0e9c9218859a71c19dd618bec50fac6fd2ae3e62dcdf2274c96"
+    "url": "https://github.com/Chiloz/chiloz-world-releases/releases/download/app-v1.0.2/patch-desktop.pck",
+    "size": 11536624,
+    "sha256": "fa338da826df95f40afa54b450b4130396d65f47a503cf86d99642b9cbfd3ffa"
    },
    "android": {
-    "url": "https://github.com/Chiloz/chiloz-world-releases/releases/download/app-v1.0.1/patch-android.pck",
-    "size": 3105888,
-    "sha256": "d525a43fb70bc0e9c9218859a71c19dd618bec50fac6fd2ae3e62dcdf2274c96"
+    "url": "https://github.com/Chiloz/chiloz-world-releases/releases/download/app-v1.0.2/patch-android.pck",
+    "size": 11536624,
+    "sha256": "fa338da826df95f40afa54b450b4130396d65f47a503cf86d99642b9cbfd3ffa"
    },
    "macos": {
-    "url": "https://github.com/Chiloz/chiloz-world-releases/releases/download/app-v1.0.1/patch-macos.pck",
-    "size": 3105888,
-    "sha256": "d525a43fb70bc0e9c9218859a71c19dd618bec50fac6fd2ae3e62dcdf2274c96"
+    "url": "https://github.com/Chiloz/chiloz-world-releases/releases/download/app-v1.0.2/patch-macos.pck",
+    "size": 11536624,
+    "sha256": "fa338da826df95f40afa54b450b4130396d65f47a503cf86d99642b9cbfd3ffa"
    }
   }
  }

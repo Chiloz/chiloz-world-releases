@@ -1,66 +1,42 @@
 {
- "version": "0.10.2",
- "date": "2026-12-12",
+ "version": "1.0.0",
+ "date": "2026-12-25",
  "notes": [
-  "Real sky, moon and weather: rain, storms, lightning, wind",
-  "New water: waves, deep sea, underwater view",
-  "Wide sandy Samfya Beach with footprints",
-  "Flowing waterfalls with mist and spray",
-  "Swimming splashes, ripples and wake",
-  "climb out of pools at any edge or ladder",
-  "Fixed: falling through the deep seabed, stuck in the Villa pool, Villa back door and bedroom, aquarium water, rain inside buildings",
-  "New recorded footstep and water sounds",
-  "Settings: a switch for every new effect, Forward+ renderer on capable PCs"
+  "Together anywhere: join anybody who is online, on land, at sea or up in a tower, and sail one ship together",
+  "The Broken Crown: the last chapter and the ending",
+  "Now for Mac too, Apple Silicon and Intel",
+  "Faster and lighter: a third less graphics memory",
+  "Your story, health and challenges stay with your account, also without internet",
+  "Footpaths carry you and street lamps stand by day",
+  "Travel works from every floor of JOKACHI TOWER",
+  "Fixed: the app closes cleanly, Esc closes every window, no more cars parked in front of garden gates"
  ],
  "page": "https://chiloz-world.web.app/download",
  "builds": {
   "linux": {
-   "url": "https://github.com/Chiloz/chiloz-world-releases/releases/download/app-v0.10.2/ChilozWorld-Linux.deb",
-   "size": 153328900,
-   "sha256": "ce7f99b28a27610daf0eab67fc0995b41337a7126296e094308f1604b9c4b9d6"
+   "url": "https://github.com/Chiloz/chiloz-world-releases/releases/download/app-v1.0.0/ChilozWorld-Linux.deb",
+   "size": 229098516,
+   "sha256": "0b44e2e94be93e65a2e4e26fbbe21d03c2e86129da4c9bbaf90a14d3235b1aa2"
   },
   "linux_zip": {
-   "url": "https://github.com/Chiloz/chiloz-world-releases/releases/download/app-v0.10.2/ChilozWorld-Linux.zip",
-   "size": 153098492,
-   "sha256": "2513a653279fdc10ffbf42c8b220a9f5e4ed70dda5795353c3bd075944efa7bb"
+   "url": "https://github.com/Chiloz/chiloz-world-releases/releases/download/app-v1.0.0/ChilozWorld-Linux.zip",
+   "size": 229097997,
+   "sha256": "0ac1fda08ab5a6937e919eca69f327ace36608e9f42d6d8cdbddbc4c86570347"
   },
   "windows": {
-   "url": "https://github.com/Chiloz/chiloz-world-releases/releases/download/app-v0.10.2/ChilozWorld-Windows.zip",
-   "size": 160313918,
-   "sha256": "7382181415d290c25ad155ff2054dedc9f13ba8ff9f6bc9fb84af3356920582f"
+   "url": "https://github.com/Chiloz/chiloz-world-releases/releases/download/app-v1.0.0/ChilozWorld-Windows.zip",
+   "size": 236313413,
+   "sha256": "5f0f5f60d8b777cc4fc24eea2f4085a5e9ffefac508809ca44e20745f6167fdf"
+  },
+  "macos": {
+   "url": "https://github.com/Chiloz/chiloz-world-releases/releases/download/app-v1.0.0/ChilozWorld-Mac.zip",
+   "size": 258595797,
+   "sha256": "f67c0d64d96223411f005828a9b59e0a93744ae63a40c609c53e504c1009e753"
   },
   "android": {
-   "url": "https://github.com/Chiloz/chiloz-world-releases/releases/download/app-v0.10.2/ChilozWorld-Android.apk",
-   "size": 168615060,
-   "sha256": "8de081c7a18d1acdc937dc183da7df30902ef08bfea8f14b5d64d6ceefdde943"
-  }
- },
- "patch": {
-  "version": "0.17.0",
-  "base": "0.10.2",
-  "date": "2026-12-24",
-  "notes": [
-   "Kopala Oceanarium: a lift right of the doors takes you to the halls under the sea",
-   "Great Dome, Shark Theatre, Jelly Garden and Deep Cafe, joined by glass tunnels",
-   "feed the sharks, eat at the cafe, collect four sea stamps for K60",
-   "staff and visitors in the whole museum"
-  ],
-  "files": {
-   "linux": {
-    "url": "https://github.com/Chiloz/chiloz-world-releases/releases/download/app-v0.17.0/patch-desktop.pck",
-    "size": 170441264,
-    "sha256": "25fba38467e0b99e98108a83544f55bfd98d570a7830c1920736d9ce7707aeea"
-   },
-   "windows": {
-    "url": "https://github.com/Chiloz/chiloz-world-releases/releases/download/app-v0.17.0/patch-desktop.pck",
-    "size": 170441264,
-    "sha256": "25fba38467e0b99e98108a83544f55bfd98d570a7830c1920736d9ce7707aeea"
-   },
-   "android": {
-    "url": "https://github.com/Chiloz/chiloz-world-releases/releases/download/app-v0.17.0/patch-android.pck",
-    "size": 170441264,
-    "sha256": "61217fda929a7e5d821f74916bcf188ff57096f7f25f81b773d16d2e79b5b11a"
-   }
+   "url": "https://github.com/Chiloz/chiloz-world-releases/releases/download/app-v1.0.0/ChilozWorld-Android.apk",
+   "size": 290027803,
+   "sha256": "9c8d656d3005f59525d8669a04b266a0cfbd3b47ec48eb4a02e61a562e3370b4"
   }
  }
 }

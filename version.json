@@ -38,5 +38,35 @@
    "size": 290027803,
    "sha256": "9c8d656d3005f59525d8669a04b266a0cfbd3b47ec48eb4a02e61a562e3370b4"
   }
+ },
+ "patch": {
+  "version": "1.0.1",
+  "base": "1.0.0",
+  "date": "2026-12-25",
+  "notes": [
+   "Snow over Kopala, a Christmas tree with a present for everybody in front of JOKACHI TOWER, lights in the streets and wreaths on the doors, every room decorated, footprints in the snow"
+  ],
+  "files": {
+   "linux": {
+    "url": "https://github.com/Chiloz/chiloz-world-releases/releases/download/app-v1.0.1/patch-desktop.pck",
+    "size": 3105888,
+    "sha256": "d525a43fb70bc0e9c9218859a71c19dd618bec50fac6fd2ae3e62dcdf2274c96"
+   },
+   "windows": {
+    "url": "https://github.com/Chiloz/chiloz-world-releases/releases/download/app-v1.0.1/patch-desktop.pck",
+    "size": 3105888,
+    "sha256": "d525a43fb70bc0e9c9218859a71c19dd618bec50fac6fd2ae3e62dcdf2274c96"
+   },
+   "android": {
+    "url": "https://github.com/Chiloz/chiloz-world-releases/releases/download/app-v1.0.1/patch-android.pck",
+    "size": 3105888,
+    "sha256": "d525a43fb70bc0e9c9218859a71c19dd618bec50fac6fd2ae3e62dcdf2274c96"
+   },
+   "macos": {
+    "url": "https://github.com/Chiloz/chiloz-world-releases/releases/download/app-v1.0.1/patch-macos.pck",
+    "size": 3105888,
+    "sha256": "d525a43fb70bc0e9c9218859a71c19dd618bec50fac6fd2ae3e62dcdf2274c96"
+   }
+  }
  }
 }
